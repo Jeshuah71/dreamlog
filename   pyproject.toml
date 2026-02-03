@@ -1,0 +1,11 @@
+### `pyproject.toml`
+```toml
+[project]
+name = "dreamlog"
+version = "0.1.0"
+description = "Dream Log Compiler (strange CLI project)"
+requires-python = ">=3.10"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
